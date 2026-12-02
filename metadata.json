@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix CloudAttend",
+  "description": "A secure, cloud-based attendance management platform for institutions to track, monitor, and report student attendance efficiently.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
